@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+#body{
+    height: 100vh;
+}
+
+#qutu{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+#qutu div{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 2px solid;
+    cursor: pointer;
+}
+
+#red{
+    background-color: red;
+}
+#blue{
+    background-color: blue;
+}
+#green{
+    background-color: green;
+}
+#orange{
+    background-color: orange;
+}
